@@ -1,4 +1,3 @@
-Dưới đây là phiên bản được chuẩn hóa bằng **tiếng Việt**, giữ nguyên cấu trúc, thuật ngữ kỹ thuật và nội dung kiến trúc của tài liệu Waku. Các tên file, thư mục, hàm và thuật ngữ trong code vẫn được giữ nguyên để thuận tiện khi đối chiếu với source code.
 
 # **Kiến trúc Waku – Bức tranh tổng thể**
 
